@@ -72,9 +72,10 @@ describe('Tabs', () => {
         })
     });
 
-    test('adds themeTabContainer class', () => {
+    test('adds themeTabsContainer and themeTabList classes', () => {
         render(<TabsWithThemeTabsContainerAndSize />);
         expect(screen.getByTestId('tabs-wrapper')).toHaveClass('border-b border--gray-light w300 flex flex--end-main');
+        expect(screen.getByRole('tablist')).toHaveClass('flex gapx12 flex--wrap gapy6');
     });
 
     test('adds color classes', () => {

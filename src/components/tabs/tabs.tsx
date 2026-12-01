@@ -19,6 +19,7 @@ export interface TabsProps {
   size?: SizeType;
   tabBorder?: boolean;
   themeTabsContainer?: string;
+  themeTabList?: string;
   themeTabItem?: string;
   id?: string;
 }
@@ -31,6 +32,7 @@ export default function Tabs({
   onChange,
   themeTabItem = 'color-gray color-gray-dark-on-active color-blue-on-hover',
   themeTabsContainer = '',
+  themeTabList = '',
   id
 }: TabsProps): ReactElement {
   const small = size === SIZE_SMALL;
@@ -76,11 +78,15 @@ export default function Tabs({
         data-testid={id ? `tabs-wrapper-${id}` : 'tabs-wrapper'}
       >
         <RadixTabs.List
-          className={classnames('flex', {
-            'mb-neg1': tabBorder,
-            gapx12: small && tabBorder,
-            'gapx24 gapx36-mxl': !small && tabBorder
-          })}
+          className={classnames(
+            'flex',
+            {
+              'mb-neg1': tabBorder,
+              gapx12: small && tabBorder,
+              'gapx24 gapx36-mxl': !small && tabBorder
+            },
+            themeTabList
+          )}
         >
           {itemEls}
         </RadixTabs.List>
@@ -129,6 +135,8 @@ Tabs.propTypes = {
   tabBorder: PropTypes.bool,
   /** Css classes for wrapping the tabs. */
   themeTabsContainer: PropTypes.string,
+  /** Css classes for the list that holds the tabs, e.g. `flex--wrap` to let the tabs wrap onto more lines. */
+  themeTabList: PropTypes.string,
   /** Css classes for the tab item. Active tab has the is-active class, so you can use *-on-active to
    * control the color of the active tab.
    */
