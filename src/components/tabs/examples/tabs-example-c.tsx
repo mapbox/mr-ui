@@ -4,7 +4,8 @@ Small, unbolded tabs, as in Studio's style editor.
 Each item's label is derived from its ID instead of separately provided.
 
 Also, the container's layout classes illustrate one way that you can
-right-align the tabs.
+right-align the tabs, and `themeTabList` lets the tabs wrap onto more
+lines when they don't fit.
 */
 import React, { ReactElement, useState } from 'react';
 import Tabs from '../tabs';
@@ -32,6 +33,7 @@ export default function Example(): ReactElement {
         onChange={(id: string) => setActive(id)}
         size="small"
         themeTabsContainer={'border-b border--gray-light w300 flex flex--end-main'}
+        themeTabList="flex--wrap gapy6"
       />
     </div>
   );
