@@ -27,6 +27,16 @@ describe('Tooltip', () => {
     });
   });
 
+  test('applies zIndex', async () => {
+    render(<Tooltip content="A tooltip" zIndex={1001}><span data-testid="trigger">trigger</span></Tooltip>);
+    await userEvent.hover(screen.getByTestId("trigger"));
+
+    await waitFor(() => {
+      // The first match is the content; Radix repeats the text for screen readers.
+      expect(screen.getAllByText('A tooltip')[0]).toHaveStyle({ zIndex: '1001' });
+    });
+  });
+
   test('does not render tooltip when disabled', async () => {
     render(<Tooltip disabled content="A tooltip"><span data-testid="trigger">trigger</span></Tooltip>);
     await userEvent.hover(screen.getByTestId("trigger"));
