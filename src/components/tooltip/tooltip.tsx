@@ -24,6 +24,7 @@ export interface TooltipProps {
   maxWidth?: 'small' | 'medium' | 'none';
   disabled?: boolean;
   ariaLabel?: string;
+  zIndex?: number | string;
 }
 
 interface TooltipTriggerProps {
@@ -81,7 +82,8 @@ export default function Tooltip({
   maxWidth = 'medium',
   content,
   children,
-  ariaLabel
+  ariaLabel,
+  zIndex
 }: TooltipProps): ReactElement {
   const { background, borderColor, color, fill, shadowColor } =
     getTheme(coloring);
@@ -122,7 +124,8 @@ export default function Tooltip({
             sideOffset={6}
             className={bodyClasses}
             style={{
-              filter: `drop-shadow(0 0 4px ${shadowColor})`
+              filter: `drop-shadow(0 0 4px ${shadowColor})`,
+              zIndex
             }}
           >
             {getContent()}
@@ -181,5 +184,9 @@ Tooltip.propTypes = {
    * Optionally provide a description of the tooltip content. By default,
    * screenreaders will announce the content inside the component.
    */
-  ariaLabel: PropTypes.string
+  ariaLabel: PropTypes.string,
+  /**
+   * z-index of the tooltip.
+   */
+  zIndex: PropTypes.oneOfType([PropTypes.number, PropTypes.string])
 };
