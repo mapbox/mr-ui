@@ -83,7 +83,7 @@ export default function Tooltip({
   content,
   children,
   ariaLabel,
-  zIndex = 'auto'
+  zIndex
 }: TooltipProps): ReactElement {
   const { background, borderColor, color, fill, shadowColor } =
     getTheme(coloring);
