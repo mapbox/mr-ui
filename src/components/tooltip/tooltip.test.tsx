@@ -37,6 +37,16 @@ describe('Tooltip', () => {
     });
   });
 
+  test('sets no zIndex without the prop', async () => {
+    render(<Tooltip content="A tooltip"><span data-testid="trigger">trigger</span></Tooltip>);
+    await userEvent.hover(screen.getByTestId("trigger"));
+
+    await waitFor(() => {
+      expect(screen.getByRole('tooltip')).toBeInTheDocument();
+    });
+    expect(screen.getAllByText('A tooltip')[0].style.zIndex).toBe('');
+  });
+
   test('does not render tooltip when disabled', async () => {
     render(<Tooltip disabled content="A tooltip"><span data-testid="trigger">trigger</span></Tooltip>);
     await userEvent.hover(screen.getByTestId("trigger"));
