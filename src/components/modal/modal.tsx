@@ -126,7 +126,10 @@ export default function Modal({
   } = {
     className: classnames(
       `relative ${marginClass} ${widthClass} bg-white round ${themeContent}`,
-      { 'px36 py36': padding === 'large' }
+      {
+        'px36 py36': padding === 'large',
+        'color-text': !themeContent.includes('color-')
+      }
     )
   };
 
@@ -242,7 +245,8 @@ Modal.propTypes = {
   themeOverlay: PropTypes.string,
   /**
    * Additional CSS classes to apply to the content,
-   * along with existing classes `relative bg-white round`
+   * along with existing classes `relative bg-white round`, and `color-text`
+   * unless you pass a `color-` class
    */
   themeContent: PropTypes.string,
   /**

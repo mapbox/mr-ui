@@ -66,4 +66,20 @@ describe('Drawer', () => {
       expect(mockedOnExit).toHaveBeenCalledTimes(1);
     });
   });
+
+  test('themeContent color classes replace the default background and text color', () => {
+    render(
+      <Drawer
+        onExit={jest.fn()}
+        accessibleDescription="Themed drawer description"
+        themeContent="bg-gray-dark color-white"
+      >
+        <div>Drawer body</div>
+      </Drawer>
+    );
+    const content = screen.getByRole('dialog');
+    expect(content).toHaveClass('bg-gray-dark', 'color-white');
+    expect(content).not.toHaveClass('bg-white');
+    expect(content).not.toHaveClass('color-text');
+  });
 });

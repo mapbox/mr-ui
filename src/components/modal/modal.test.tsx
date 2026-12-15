@@ -146,4 +146,19 @@ describe('Modal', () => {
     render(<Modal {...props} />);
     expect(screen.queryByTestId('modal-close')).not.toBeInTheDocument();
   });
+
+  test('a themeContent text color replaces the default color-text', () => {
+    render(
+      <Modal
+        accessibleTitle="Themed modal title"
+        accessibleDescription="Themed modal description"
+        themeContent="color-white"
+      >
+        <div>Content</div>
+      </Modal>
+    );
+    const content = screen.getByRole('dialog');
+    expect(content).toHaveClass('bg-white', 'color-white');
+    expect(content).not.toHaveClass('color-text');
+  });
 });

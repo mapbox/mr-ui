@@ -161,7 +161,7 @@ exports[`ContextMenu basic renders 1`] = `
   >
     <div
       aria-orientation="vertical"
-      class="bg-white round shadow-darken10 px6 py6 txt-s wmin240"
+      class="bg-white color-text round shadow-darken10 px6 py6 txt-s wmin240"
       data-align="start"
       data-orientation="vertical"
       data-radix-menu-content=""
