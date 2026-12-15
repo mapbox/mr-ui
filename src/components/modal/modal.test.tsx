@@ -152,13 +152,13 @@ describe('Modal', () => {
       <Modal
         accessibleTitle="Themed modal title"
         accessibleDescription="Themed modal description"
-        themeContent="color-white"
+        themeContent="color-blue"
       >
         <div>Content</div>
       </Modal>
     );
     const content = screen.getByRole('dialog');
-    expect(content).toHaveClass('bg-white', 'color-white');
+    expect(content).toHaveClass('bg-white', 'color-blue');
     expect(content).not.toHaveClass('color-text');
   });
 });
