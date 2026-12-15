@@ -29,7 +29,7 @@ exports[`Drawer basic renders 1`] = `
     <div
       aria-describedby="radix-_r_2_"
       aria-labelledby="radix-_r_1_"
-      class="overflow-auto scroll-styled fixed top bottom  left bg-white"
+      class="overflow-auto scroll-styled fixed top bottom  left bg-white color-text"
       data-state="open"
       id="radix-_r_0_"
       role="dialog"
@@ -94,7 +94,7 @@ exports[`Drawer basic, left renders 1`] = `
     <div
       aria-describedby="radix-_r_8_"
       aria-labelledby="radix-_r_7_"
-      class="overflow-auto scroll-styled fixed top bottom  left bg-white"
+      class="overflow-auto scroll-styled fixed top bottom  left bg-white color-text"
       data-state="open"
       id="radix-_r_6_"
       role="dialog"
@@ -159,7 +159,7 @@ exports[`Drawer basic, right renders 1`] = `
     <div
       aria-describedby="radix-_r_e_"
       aria-labelledby="radix-_r_d_"
-      class="overflow-auto scroll-styled fixed top bottom  right bg-white"
+      class="overflow-auto scroll-styled fixed top bottom  right bg-white color-text"
       data-state="open"
       id="radix-_r_c_"
       role="dialog"

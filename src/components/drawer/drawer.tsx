@@ -59,8 +59,8 @@ export default function Drawer({
       {
         left: side === 'left',
         right: side === 'right',
-        // Default background color
-        'bg-white': !themeContent?.includes('bg-')
+        'bg-white': !themeContent?.includes('bg-'),
+        'color-text': !themeContent.includes('color-')
       }
     )
   };
@@ -114,7 +114,8 @@ Drawer.propTypes = {
   themeOverlay: PropTypes.string,
   /**
    * Additional class name for the content,
-   * along with the existing classes `overflow-auto scroll-styled fixed top bottom`
+   * along with the existing classes `overflow-auto scroll-styled fixed top bottom`, and
+   * `bg-white` and `color-text` unless you pass a `bg-` or `color-` class
    */
   themeContent: PropTypes.string,
   /**

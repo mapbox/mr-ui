@@ -33,7 +33,7 @@ export default function ContextMenu({
   onChange,
   onOpenChange,
   options,
-  themeControlWrapper = 'bg-white round shadow-darken10 px6 py6 txt-s wmin240',
+  themeControlWrapper = 'bg-white color-text round shadow-darken10 px6 py6 txt-s wmin240',
   themeItem = 'px6 py6 round',
   themeTitle = 'px6 py6 txt-bold',
   themeSeparator = 'border-t border--gray-light my6'

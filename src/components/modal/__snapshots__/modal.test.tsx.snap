@@ -29,7 +29,7 @@ exports[`Modal all options renders 1`] = `
     <div
       aria-describedby="radix-_r_17_"
       aria-labelledby="radix-_r_16_"
-      class="relative my120 wmax360 w-11/12 bg-white round "
+      class="relative my120 wmax360 w-11/12 bg-white round  color-text"
       data-state="open"
       id="radix-_r_15_"
       role="dialog"
@@ -132,7 +132,7 @@ exports[`Modal basic renders 1`] = `
     <div
       aria-describedby="radix-_r_2_"
       aria-labelledby="radix-_r_1_"
-      class="relative my12 my60-mm wmax360 w-11/12 bg-white round  px36 py36"
+      class="relative my12 my60-mm wmax360 w-11/12 bg-white round  px36 py36 color-text"
       data-state="open"
       id="radix-_r_0_"
       role="dialog"
@@ -175,7 +175,7 @@ exports[`Modal basic renders 1`] = `
     <div
       aria-describedby="radix-_r_5_"
       aria-labelledby="radix-_r_4_"
-      class="relative my12 my60-mm wmax360 w-11/12 bg-white round  px36 py36"
+      class="relative my12 my60-mm wmax360 w-11/12 bg-white round  px36 py36 color-text"
       data-state="open"
       id="radix-_r_3_"
       role="dialog"
@@ -285,7 +285,7 @@ exports[`Modal basic, auto renders 1`] = `
     <div
       aria-describedby="radix-_r_v_"
       aria-labelledby="radix-_r_u_"
-      class="relative my12 my60-mm wmax-full bg-white round  px36 py36"
+      class="relative my12 my60-mm wmax-full bg-white round  px36 py36 color-text"
       data-state="open"
       id="radix-_r_t_"
       role="dialog"
@@ -411,7 +411,7 @@ exports[`Modal basic, large renders 1`] = `
     <div
       aria-describedby="radix-_r_n_"
       aria-labelledby="radix-_r_m_"
-      class="relative my12 my60-mm wmax600 w-11/12 bg-white round  px36 py36"
+      class="relative my12 my60-mm wmax600 w-11/12 bg-white round  px36 py36 color-text"
       data-state="open"
       id="radix-_r_l_"
       role="dialog"
